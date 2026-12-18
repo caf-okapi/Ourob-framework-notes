@@ -2,7 +2,7 @@
 
 The
 
-Briefly, the Quality and up personality types are defined generally by the following:
+Briefly, the Quality and Above personality types are defined generally by the following:
 
 - Quality personality - excitement to subtract all flaws from ... (no exceptions), 
 - Winner personality - accurate perceptions
