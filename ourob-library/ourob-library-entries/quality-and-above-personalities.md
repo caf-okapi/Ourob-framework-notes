@@ -1,4 +1,4 @@
-# Quality and Up Personalities
+# Quality and Above Personalities
 
 The
 
