@@ -4,7 +4,7 @@ The
 
 Briefly, the Quality and up personality types are defined generally by the following:
 
-- Quality personality - 
-- Winner personality - 
+- Quality personality - excitement to subtract all flaws from ... (no exceptions), 
+- Winner personality - accurate perceptions
 - Ourob personality - 
 
