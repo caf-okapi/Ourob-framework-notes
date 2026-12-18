@@ -10,5 +10,13 @@ And why is there a Personalized Ourob System? And why is it named that? Well - t
 
 That is what the Personalized Ourob System is for. And that's what I'm here for.
 
+So!
 
+First, we can go into more detail about the specific parts of the Personalized Ourob System.
 
+- Reminder and Emergency Reminder (E. Reminder) Lines
+- Tasks List/Sheet
+- To-Dos List(s)
+- Environment Benefits List
+
+The Personalized Ourob System is, as I explained, 
