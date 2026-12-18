@@ -5,3 +5,10 @@ Welcome to **Phase I** of the Eights System. Whether you've decided to take on y
 We'll be starting with (or aiming to, at least) the easiest things here in Phase I, and we'll move on to the more difficult things later. 
 
 As I mentioned before, the Eights System is all about developing your own Personalized Ourob System.
+
+And why is there a Personalized Ourob System? And why is it named that? Well - the Ourob Framework is a framework designed to take people from any kind of circumstance, basically, and make them win. But, naturally, every person has their own specific circumstances, and no one answer will be perfect for everybody and/or their situations. So, the Personalized System is the person coming up with the perfect answer for their own personal situation and integrating the tools necessary for that to work.
+
+That is what the Personalized Ourob System is for. And that's what I'm here for.
+
+
+
