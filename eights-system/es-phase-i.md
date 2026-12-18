@@ -19,4 +19,4 @@ First, we can go into more detail about the specific parts of the Personalized O
 - To-Dos List(s)
 - Environment Benefits List
 
-The Personalized Ourob System is, as I explained, 
+The Personalized Ourob System is, as I explained, is personal to you and can be made however you like once you understand all the parts and what they're for. Whatever suits you or your circumstances best. But, the system we recommend
