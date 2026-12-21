@@ -5,8 +5,8 @@ project:
 book:
   title: "Ourob Framework"
   chapters:
-    - index.qmd
-    - 18-and-up-intro.qmd
+    - index.md
+    - eights-intro.md
 
 format:
   html:
