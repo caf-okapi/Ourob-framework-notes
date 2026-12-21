@@ -1,3 +1,7 @@
+---
+title: "Eights Intro 2"
+---
+
 [... What is winning?](eights-intro.md) 
 
 
