@@ -4,7 +4,7 @@ project:
  
 book:
   title: "Ourob Framework"
-  downloads: [typst, epub]
+  downloads: [pdf, epub]
   chapters:
     - index.md
     - eights-intro.md
