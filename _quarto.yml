@@ -4,6 +4,7 @@ project:
  
 book:
   title: "Ourob Framework"
+  author: " "
   downloads: [pdf, epub]
   chapters:
     - index.md
