@@ -13,10 +13,11 @@ book:
     - part: "Eights System"
       chapters: 
         - eights-system/intro-page.md
+        - eights-system/introduction.md
   appendices:
   - part: "Notes"
     chapters:
-      - notes/no-magical-thinking.md
+      - appendices/notes/no-magical-thinking.md
 
 format:
   html:
