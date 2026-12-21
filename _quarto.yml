@@ -14,3 +14,6 @@ format:
     theme:
       dark: darkly
       light: cosmo
+  pdf:
+    pdf-engine: typst
+  epub: default
