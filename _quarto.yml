@@ -9,6 +9,14 @@ book:
   chapters:
     - index.md
     - eights-intro.md
+    - eights-intro-2.md
+    - part: "Eights System"
+      chapters: 
+        - eights-system/intro-page.md
+  appendices:
+  - part: "Notes"
+    chapters:
+      - notes/no-magical-thinking.md
 
 format:
   html:
