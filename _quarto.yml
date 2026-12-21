@@ -4,7 +4,7 @@ project:
  
 book:
   title: "Ourob Framework"
-  downloads: [pdf, epub]
+  downloads: [typst, epub]
   chapters:
     - index.md
     - eights-intro.md
@@ -14,6 +14,5 @@ format:
     theme:
       dark: darkly
       light: cosmo
-  pdf:
-    pdf-engine: typst
-  epub: default
+typst: default
+epub: default
