@@ -14,5 +14,5 @@ format:
     theme:
       dark: darkly
       light: cosmo
-typst: default
-epub: default
+  typst: default
+  epub: default
