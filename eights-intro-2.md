@@ -1,5 +1,5 @@
 ---
-title: "Eights Intro 2"
+title: "Introduction Cont'd"
 ---
 
 [... What is winning?](eights-intro.md) 
