@@ -14,9 +14,8 @@ book:
       chapters: 
         - eights-system/intro-page.md
         - eights-system/introduction.md
-    - part: "Ourob Library"
+    - part: ourob-library/intro-page.md
       chapters: 
-        - ourob-library/intro-page.md
         - ourob-library/introduction.md
         - ourob-library/a.md
         - ourob-library/b.md
@@ -44,15 +43,18 @@ book:
         - ourob-library/x.md
         - ourob-library/y.md
         - ourob-library/z.md
-    - part: "Thinking and Other Ideas"
+    - part: thinking-and-other-ideas/intro-page.md
       chapters: 
-        - thinking-and-other-ideas/intro-page.md
         - thinking-and-other-ideas/introduction.md
     
-    - part: "Appendices"
-      - part: "Notes"
-        appendices:
-        - appendices/notes/no-magical-thinking.md
+    - part: "Appendices (Lists)"
+      chapters:
+      - appendices/lists/poisoning-terms-and-phrases/index.md
+      - appendices/lists/poisoning-terms-and-phrases/laziness.md
+    - part: "Appendices (Notes)"
+      chapters:
+      - appendices/notes/no-magical-thinking.md
+    - appendices/________'_-wish.md
 
 format:
   html:
