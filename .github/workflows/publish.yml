@@ -16,9 +16,6 @@ jobs:
       - name: Render Quarto Book
         run: |
              quarto render
-             find _book/ourob-library/ourob-library-entries -name "*.md" -delete || true
-             quarto render ourob-library/ourob-library-entries/ --profile extra
-             python3 fix_links.py
       - name: Copy Cloudflare config into build output
         run: |
           cp wrangler.jsonc _book/wrangler.jsonc
