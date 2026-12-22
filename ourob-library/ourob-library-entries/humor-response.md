@@ -1,4 +1,8 @@
-# Humor Response
+---
+pagetitle: "Humor Response"
+---
+
+## Humor Response {.unnumbered .unlisted}
 
 Humor Response is a function of the involuntary-brain (i-brain). It triggers the feelings of finding things funny or needing to laugh.
 
