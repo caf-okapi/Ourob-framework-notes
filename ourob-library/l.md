@@ -1,4 +1,4 @@
-# L
+# L {.unnumbered}
 [Life Partners](ourob-library-entries/life-partners.md)
 
 [Loneliness](ourob-library-entries/loneliness.md)
