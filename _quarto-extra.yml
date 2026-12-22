@@ -1,7 +1,6 @@
 project:
   type: book
-  output-dir: _book
-  render:
+  chapters:
     - ourob-library/ourob-library-entries/________'_-wish.md
     - ourob-library/ourob-library-entries/alternate-flow-entry-methods.md
     - ourob-library/ourob-library-entries/anti-tigers.md
