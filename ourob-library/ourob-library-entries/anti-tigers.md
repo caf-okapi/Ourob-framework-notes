@@ -1,5 +1,5 @@
 ---
-title: "Anti-Tigers"
+pagetitle: "Anti-Tigers"
 ---
 
 ## Anti-Tigers {.unnumbered .unlisted}
