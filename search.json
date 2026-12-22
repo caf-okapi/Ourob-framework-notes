@@ -335,45 +335,45 @@
   {
     "objectID": "ourob-library/w.html",
     "href": "ourob-library/w.html",
-    "title": "3  W",
+    "title": "W",
     "section": "",
     "text": "Weapons\nV | Index | X",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>W</span>"
+      "W"
     ]
   },
   {
     "objectID": "ourob-library/x.html",
     "href": "ourob-library/x.html",
-    "title": "4  X",
+    "title": "3  X",
     "section": "",
     "text": "W | Index | Y",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>X</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>X</span>"
     ]
   },
   {
     "objectID": "ourob-library/y.html",
     "href": "ourob-library/y.html",
-    "title": "5  Y",
+    "title": "4  Y",
     "section": "",
     "text": "X | Index | Z",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Y</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Y</span>"
     ]
   },
   {
     "objectID": "ourob-library/z.html",
     "href": "ourob-library/z.html",
-    "title": "6  Z",
+    "title": "5  Z",
     "section": "",
     "text": "Y | Index | N/A",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Z</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Z</span>"
     ]
   },
   {
@@ -400,11 +400,11 @@
   {
     "objectID": "appendices/________'_-wish.html",
     "href": "appendices/________'_-wish.html",
-    "title": "9  ________’_ Wish",
+    "title": "8  ________’_ Wish",
     "section": "",
-    "text": "ENTER THE PASSWORD\n\n9.0.0.0.0.1 hint: from EIGHTS to WISHES",
+    "text": "ENTER THE PASSWORD\n\n8.0.0.0.0.1 hint: from EIGHTS to WISHES",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>________'_ Wish</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>________'_ Wish</span>"
     ]
   }
 ]
