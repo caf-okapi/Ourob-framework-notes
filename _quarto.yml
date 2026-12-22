@@ -18,32 +18,32 @@ book:
       chapters: 
         - ourob-library/intro-page.md
         - ourob-library/introduction.md
-        - a.md
-        - b.md
-        - c.md
-        - d.md
-        - e.md
-        - f.md
-        - g.md
-        - h.md
-        - i.md
-        - j.md
-        - k.md
-        - l.md
-        - m.md
-        - n.md
-        - o.md
-        - p.md
-        - q.md
-        - r.md
-        - s.md
-        - t.md
-        - u.md
-        - v.md
-        - w.md
-        - x.md
-        - y.md
-        - z.md
+        - ourob-library/a.md
+        - ourob-library/b.md
+        - ourob-library/c.md
+        - ourob-library/d.md
+        - ourob-library/e.md
+        - ourob-library/f.md
+        - ourob-library/g.md
+        - ourob-library/h.md
+        - ourob-library/i.md
+        - ourob-library/j.md
+        - ourob-library/k.md
+        - ourob-library/l.md
+        - ourob-library/m.md
+        - ourob-library/n.md
+        - ourob-library/o.md
+        - ourob-library/p.md
+        - ourob-library/q.md
+        - ourob-library/r.md
+        - ourob-library/s.md
+        - ourob-library/t.md
+        - ourob-library/u.md
+        - ourob-library/v.md
+        - ourob-library/w.md
+        - ourob-library/x.md
+        - ourob-library/y.md
+        - ourob-library/z.md
     - part: "Thinking and Other Ideas"
       chapters: 
         - thinking-and-other-ideas/intro-page.md
