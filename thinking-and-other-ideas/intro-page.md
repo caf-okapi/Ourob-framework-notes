@@ -1,5 +1,5 @@
 ---
-title: "Thinking & Other Ideas - Intro Page"
+title: "Thinking & Other Ideas"
 unnumbered: true
 ---
 <div align="center">
