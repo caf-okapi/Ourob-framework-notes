@@ -313,67 +313,67 @@
   {
     "objectID": "ourob-library/u.html",
     "href": "ourob-library/u.html",
-    "title": "3  U",
+    "title": "U",
     "section": "",
     "text": "T | Index | V",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>U</span>"
+      "U"
     ]
   },
   {
     "objectID": "ourob-library/v.html",
     "href": "ourob-library/v.html",
-    "title": "4  V",
+    "title": "V",
     "section": "",
     "text": "U | Index | W",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>V</span>"
+      "V"
     ]
   },
   {
     "objectID": "ourob-library/w.html",
     "href": "ourob-library/w.html",
-    "title": "5  W",
+    "title": "3  W",
     "section": "",
     "text": "Weapons\nV | Index | X",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>W</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>W</span>"
     ]
   },
   {
     "objectID": "ourob-library/x.html",
     "href": "ourob-library/x.html",
-    "title": "6  X",
+    "title": "4  X",
     "section": "",
     "text": "W | Index | Y",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>X</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>X</span>"
     ]
   },
   {
     "objectID": "ourob-library/y.html",
     "href": "ourob-library/y.html",
-    "title": "7  Y",
+    "title": "5  Y",
     "section": "",
     "text": "X | Index | Z",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Y</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Y</span>"
     ]
   },
   {
     "objectID": "ourob-library/z.html",
     "href": "ourob-library/z.html",
-    "title": "8  Z",
+    "title": "6  Z",
     "section": "",
     "text": "Y | Index | N/A",
     "crumbs": [
       "Ourob Library",
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Z</span>"
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Z</span>"
     ]
   },
   {
@@ -400,11 +400,11 @@
   {
     "objectID": "appendices/________'_-wish.html",
     "href": "appendices/________'_-wish.html",
-    "title": "11  ________’_ Wish",
+    "title": "9  ________’_ Wish",
     "section": "",
-    "text": "ENTER THE PASSWORD\n\n11.0.0.0.0.1 hint: from EIGHTS to WISHES",
+    "text": "ENTER THE PASSWORD\n\n9.0.0.0.0.1 hint: from EIGHTS to WISHES",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>________'_ Wish</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>________'_ Wish</span>"
     ]
   }
 ]
