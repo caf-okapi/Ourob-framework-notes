@@ -4,8 +4,6 @@ project:
   render:
     - ourob-library/ourob-library-entries/*.md
 
-book: null
-
 website:
   sidebar:
     style: "docked"
