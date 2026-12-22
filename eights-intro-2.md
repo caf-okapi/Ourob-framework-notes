@@ -1,6 +1,15 @@
 ---
 title: "What is Winning?"
 unnumbered: true
+format:
+  html:
+    include-in-header:
+      text: |
+        <style>
+        #title-block-header {
+          display: none;
+        }
+        </style>
 ---
 
 [... What is winning?](eights-intro.md) 
