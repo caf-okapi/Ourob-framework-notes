@@ -1,4 +1,4 @@
-# The Ourob Fantasy - Chapter 1 {.unnumbered .hidden-heading}
+# > The Ourob Fantasy - Chapter 1
 
 ... In the birth of a new Fantasy.
 
