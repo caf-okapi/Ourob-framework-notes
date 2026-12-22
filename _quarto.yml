@@ -60,5 +60,6 @@ format:
     theme:
       dark: darkly
       light: cosmo
+    css: styles.css
   typst: default
   epub: default
