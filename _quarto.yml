@@ -14,6 +14,15 @@ book:
       chapters: 
         - eights-system/intro-page.md
         - eights-system/introduction.md
+    - part: "Ourob Library"
+      chapters: 
+        - ourob-library/intro-page.md
+        - ourob-library/introduction.md
+    - part: "Thinking and Other Ideas"
+      chapters: 
+        - thinking-and-other-ideas/intro-page.md
+        - thinking-and-other-ideas/introduction.md
+      
   appendices:
   - part: "Notes"
     chapters:
