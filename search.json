@@ -80,5 +80,38 @@
       "Eights System",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Eights System</span>"
     ]
+  },
+  {
+    "objectID": "ourob-library/intro-page.html",
+    "href": "ourob-library/intro-page.html",
+    "title": "4  Ourob Library - Intro Page",
+    "section": "",
+    "text": "Ourob Library\n\n\n\nIndex | Introduction",
+    "crumbs": [
+      "Ourob Library",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Ourob Library - Intro Page</span>"
+    ]
+  },
+  {
+    "objectID": "thinking-and-other-ideas/intro-page.html",
+    "href": "thinking-and-other-ideas/intro-page.html",
+    "title": "6  Thinking & Other Ideas - Intro Page",
+    "section": "",
+    "text": "Ourob Library\n\n\n\nIndex | Introduction",
+    "crumbs": [
+      "Thinking and Other Ideas",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Thinking & Other Ideas - Intro Page</span>"
+    ]
+  },
+  {
+    "objectID": "thinking-and-other-ideas/introduction.html",
+    "href": "thinking-and-other-ideas/introduction.html",
+    "title": "Introduction",
+    "section": "",
+    "text": "welcome",
+    "crumbs": [
+      "Thinking and Other Ideas",
+      "Introduction"
+    ]
   }
 ]
