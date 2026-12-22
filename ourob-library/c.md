@@ -1,4 +1,4 @@
-# C
+# C {.unnumbered}
 [Confidence](ourob-library-entries/confidence.md)
 
 [Conscious Brain (C-Brain)](ourob-library-entries/conscious-brain.md)
