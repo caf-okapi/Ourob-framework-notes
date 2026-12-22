@@ -32,4 +32,4 @@ pagetitle: "Index"
 - [Y](y.md)
 - [Z](z.md)
 
-[Intro Page](intro-page.md) | [Home](/index.md) | [A](a.md)
+Intro Page | [Home](/index.md) | [A](a.md)
