@@ -50,7 +50,6 @@ book:
         - thinking-and-other-ideas/introduction.md
     
     - part: "Appendices"
-      chapters:
       - part: "Notes"
         appendices:
         - appendices/notes/no-magical-thinking.md
