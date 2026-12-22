@@ -10,6 +10,8 @@ book:
     - index.md
     - eights-intro.md
     - eights-intro-2.md
+    - ourob-fantasy/intro-page.md
+    - ourob-fantasy/the-ourob-fantasy-ch1.md
     - part: eights-system/intro-page.md
       chapters: 
         - eights-system/introduction.md
@@ -119,6 +121,8 @@ book:
     - part: "Appendices (Notes)"
       chapters:
       - appendices/notes/no-magical-thinking.md
+    - ourob-fantasy/index.md
+    - ourob-fantasy/the-analogy-ch1.md
     - appendices/________'_-wish.md
 
 format:
