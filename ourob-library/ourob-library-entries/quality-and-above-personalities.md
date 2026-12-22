@@ -1,4 +1,8 @@
-# Quality and Above Personalities
+---
+pagetitle: "Quality & Above Personalities"
+---
+
+## Quality & Above Personalities {.unnumbered .unlisted}
 
 The
 
