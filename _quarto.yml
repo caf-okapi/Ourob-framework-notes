@@ -10,9 +10,8 @@ book:
     - index.md
     - eights-intro.md
     - eights-intro-2.md
-    - part: "Eights System"
+    - part: eights-system/intro-page.md
       chapters: 
-        - eights-system/intro-page.md
         - eights-system/introduction.md
     - part: ourob-library/intro-page.md
       chapters: 
