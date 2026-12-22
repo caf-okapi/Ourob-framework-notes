@@ -1,4 +1,4 @@
-# Introduction
+# Introduction  {.unnumbered}
 
 Hello, and welcome to the Ourob Framework! My name is Eights Ourophoen, and this is the introduction to everything the Ourob Framework is going to be.
 
