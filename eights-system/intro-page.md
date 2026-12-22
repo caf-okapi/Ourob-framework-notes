@@ -1,5 +1,5 @@
 ---
-title: "Eights System - Intro Page"
+title: "Eights System"
 unnumbered: true
 ---
 <div align="center">
