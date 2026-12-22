@@ -9,7 +9,7 @@
 
 [Ourob Library](ourob-library-entries/ourob-library.md)
 
-[Ourob Nesting Grounds](ourob-library-entries/ourob-nesting-groumds.md)
+[Ourob Nesting Grounds](ourob-library-entries/ourob-nesting-grounds.md)
 
 [Ourob Personality](ourob-library-entries/ourob-personality.md)
 
