@@ -1,4 +1,4 @@
-# E
+# E {.unnumbered}
 [Eight Pillars](ourob-library-entries/eight-pillars.md)
 
 [Eights Key](ourob-library-entries/eights-key.md)
