@@ -1,5 +1,5 @@
 ---
-title: "Ourob Fantasy - Intro Page"
+title: "Ourob Fantasy"
 unnumbered: true
 ---
 <div align="center">
