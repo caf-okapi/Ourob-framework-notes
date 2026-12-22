@@ -1,4 +1,15 @@
-# Ourob Framework Notes {.unnumbered .hidden-heading}
+---
+format:
+  html:
+    include-in-header:
+      text: |
+        <style>
+        #title-block-header {
+          display: none;
+        }
+        </style>
+---
+# Ourob Framework Notes {.unnumbered}
 
 ## Overview
 
