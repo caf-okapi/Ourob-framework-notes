@@ -2,7 +2,7 @@
 pagetitle: "Index"
 ---
 
-## Index {.unnumbered .unlisted}
+## Index {.unnumbered}
 ### Section 
 
 - [A](a.md)
