@@ -1,9 +1,10 @@
-/* Hide any file inside ol1/ol2/ from the website's left sidebar */
-.sidebar-item:has(a[href*="ourob-library/ourob-library-entries/"]) {
+/* 1. Hide ONLY the individual file items inside ol1/ol2/, not the parent ol1/ group */
+li.sidebar-item:not(:has(ul)):has(a[href*="ourob-library/ourob-library-entries/"]) {
   display: none;
 }
 
-/* Hide the duplicate YAML title block on pages using an unlisted ## heading */
+/* 2. Hide the empty title block header on pages without a YAML title */
 body:has(section.unlisted) #title-block-header {
   display: none;
 }
+
