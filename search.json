@@ -566,11 +566,11 @@
   {
     "objectID": "thinking-and-other-ideas/intro-page.html",
     "href": "thinking-and-other-ideas/intro-page.html",
-    "title": "Thinking & Other Ideas",
+    "title": "\nThinking & Other ideas\n",
     "section": "",
-    "text": "Ourob Library\n\n\n\nIndex | Introduction",
+    "text": "Index | Introduction",
     "crumbs": [
-      "Thinking & Other Ideas"
+      "intro-page.html"
     ]
   },
   {
@@ -580,7 +580,7 @@
     "section": "",
     "text": "welcome",
     "crumbs": [
-      "Thinking & Other Ideas",
+      "intro-page.html",
       "Introduction"
     ]
   },
