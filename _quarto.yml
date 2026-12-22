@@ -22,10 +22,10 @@ book:
       chapters: 
         - thinking-and-other-ideas/intro-page.md
         - thinking-and-other-ideas/introduction.md
-      
-  appendices:
-  - part: "Notes"
-    chapters:
+    
+  - part: "Appendices"
+    - part: "Notes"
+      appendices:
       - appendices/notes/no-magical-thinking.md
 
 format:
