@@ -1,5 +1,6 @@
 ---
 title: "What is Winning?"
+unnumbered: true
 ---
 
 [... What is winning?](eights-intro.md) 
