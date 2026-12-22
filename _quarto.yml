@@ -16,7 +16,7 @@ book:
     - part: ourob-library/intro-page.md
       chapters: 
         - ourob-library/introduction.md
-        - ourob-library/ourob-library-entries/index.md
+        - ourob-library/index.md
         - ourob-library/a.md
         - ourob-library/ourob-library-entries/alternate-flow-entry-methods.md
         - ourob-library/ourob-library-entries/anti-tigers.md
