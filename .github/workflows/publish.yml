@@ -15,6 +15,7 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: Render Quarto Book
         run: |
+             python3 prep_links.py
              quarto render
       - name: Copy Cloudflare config into build output
         run: |
