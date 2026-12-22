@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _book
+  render:
+    - ourob-library/ourob-library-entries/________'_-wish.md
+    - ourob-library/ourob-library-entries/alternate-flow-entry-methods.md
+    - ourob-library/ourob-library-entries/anti-tigers.md
+    - ourob-library/ourob-library-entries/black-holes.md
+    - ourob-library/ourob-library-entries/brain-compromise.md
+    - ourob-library/ourob-library-entries/confidence.md
+    - ourob-library/ourob-library-entries/conscious-brain.md
+    - ourob-library/ourob-library-entries/contributions-pillar.md
+    - ourob-library/ourob-library-entries/cringe.md
+    - ourob-library/ourob-library-entries/eight-pillars.md
+    - ourob-library/ourob-library-entries/emotions.md
+    - ourob-library/ourob-library-entries/emulation-pillar.md
+    - ourob-library/ourob-library-entries/environment-pillar.md
+    - ourob-library/ourob-library-entries/ethics.md
+    - ourob-library/ourob-library-entries/future-partners.md
+    - ourob-library/ourob-library-entries/ghost-powers.md
+    - ourob-library/ourob-library-entries/good-decent-personality.md
+    - ourob-library/ourob-library-entries/humor-response.md
+    - ourob-library/ourob-library-entries/imaginary-structure.md
+    - ourob-library/ourob-library-entries/intuition.md
+    - ourob-library/ourob-library-entries/involuntary-brain-poison.md
+    - ourob-library/ourob-library-entries/involuntary-brain.md
+    - ourob-library/ourob-library-entries/life-partners.md
+    - ourob-library/ourob-library-entries/loneliness.md
+    - ourob-library/ourob-library-entries/losers.md
