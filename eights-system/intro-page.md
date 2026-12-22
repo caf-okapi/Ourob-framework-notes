@@ -1,5 +1,5 @@
 ---
-title: "Eights System"
+pagetitle: "Eights System"
 unnumbered: true
 ---
 <div align="center">
