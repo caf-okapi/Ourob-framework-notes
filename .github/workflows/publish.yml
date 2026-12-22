@@ -16,7 +16,9 @@ jobs:
       - name: Render Quarto Book
         run: |
              quarto render
+             rm -rf _book/ourob-library/ourob-library-entries
              quarto render ourob-library/ourob-library-entries/ --profile extra
+             find _book -name "*.html" -exec sed -i 's|ourob-library/ourob-library-entries/\([^"]*\)\.md|/extra/folder1/folder2/\1.html|g' {} +
       - name: Copy Cloudflare config into build output
         run: |
           cp wrangler.jsonc _book/wrangler.jsonc
