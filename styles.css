@@ -1,5 +1,5 @@
 /* Hide any file inside ol1/ol2/ from the website's left sidebar */
-.sidebar-item:has(a[href*="ouro-library/ourob-library-entries/"]) {
+.sidebar-item:has(a[href*="ourob-library/ourob-library-entries/"]) {
   display: none;
 }
 
