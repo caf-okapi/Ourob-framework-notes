@@ -3,7 +3,7 @@ project:
   output-dir: _book
  
 book:
-  title: "Ourob Framework"
+  title: "Ourob Framework" 
   author: " "
   downloads: [pdf, epub]
   chapters:
