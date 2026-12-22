@@ -1,4 +1,4 @@
-# Ourob Framework Notes {.unnumbered}
+# Ourob Framework Notes {.unnumbered .hidden-heading}
 
 ## Overview
 
