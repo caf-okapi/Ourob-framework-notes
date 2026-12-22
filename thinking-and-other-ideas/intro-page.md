@@ -1,5 +1,6 @@
 ---
 title: "Thinking & Other Ideas - Intro Page"
+unnumbered: true
 ---
 <div align="center">
   <h1>Ourob Library</h1>
