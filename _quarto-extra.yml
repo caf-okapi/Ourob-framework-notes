@@ -1,6 +1,6 @@
 project:
   type: website
-  output-dir: _book/extra
+  output-dir: _book
   render:
     - ourob-library/ourob-library-entries/*.md
 
