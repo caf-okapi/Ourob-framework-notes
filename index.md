@@ -1,4 +1,4 @@
-# Ourob Framework Notes
+# Ourob Framework Notes {.unnumbered}
 
 ## Overview
 
