@@ -1,0 +1,9 @@
+/* Hide any file inside ol1/ol2/ from the website's left sidebar */
+.sidebar-item:has(a[href*="ol1/ol2/"]) {
+  display: none;
+}
+
+/* Hide the duplicate YAML title block on pages using an unlisted ## heading */
+body:has(section.unlisted) #title-block-header {
+  display: none;
+}
