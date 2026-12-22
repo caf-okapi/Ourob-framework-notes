@@ -1,32 +1,28 @@
-import pathlib, re
+import pathlib
+import re
 
 root = pathlib.Path(".").resolve()
 
 def path_to_id(rel_path: pathlib.Path) -> str:
-    # Converts e.g. ol1/index.md -> sec-ol1-index
     slug = "-".join(rel_path.with_suffix("").parts)
     slug = re.sub(r'[^a-zA-Z0-9_-]+', '-', slug).strip("-")
     return f"sec-{slug}"
 
-# 1. Collect all .md and .qmd files and map their exact paths to unique #sec- IDs
 files = [
     p for p in root.rglob("*")
     if p.suffix in (".md", ".qmd")
     and not any(part.startswith(".") or part == "_book" for part in p.relative_to(root).parts)
 ]
 
-id_map = {p: path_to_id(p.relative_to(root)) for p in files}
+# Matches the first #, ##, or ### heading in a file
+heading_re = re.compile(r'^(#{1,3}\s+.+?)(\s*\{([^}]*)\})?\s*$', re.MULTILINE)
+id_map = {}
 
-# Matches Markdown links: [text](relative/path/file.md) or .qmd (skips http/https)
-link_re = re.compile(r'\]\((?!https?://)([^)#?]+\.(?:md|qmd))(#[^)]+)?\)')
-# Matches the first # or ## heading in a file
-heading_re = re.compile(r'^(#{1,2}\s+.+?)(\s*\{([^}]*)\})?\s*$', re.MULTILINE)
-
+# Pass 1: Only register IDs for files where a heading actually receives {#sec-...}
 for filepath in files:
     text = filepath.read_text(encoding="utf-8")
-    sec_id = id_map[filepath]
+    sec_id = path_to_id(filepath.relative_to(root))
 
-    # Step A: Inject {#sec-...} into the first heading (preserving .unnumbered .unlisted)
     def add_id(m):
         title, _, attrs = m.group(1), m.group(2), m.group(3) or ""
         if "#sec-" in attrs:
@@ -34,9 +30,17 @@ for filepath in files:
         new_attrs = f"#{sec_id} {attrs}".strip()
         return f"{title} {{{new_attrs}}}"
 
-    text = heading_re.sub(add_id, text, count=1)
+    new_text, count = heading_re.subn(add_id, text, count=1)
+    if count > 0:
+        filepath.write_text(new_text, encoding="utf-8")
+        id_map[filepath] = sec_id
 
-    # Step B: Rewrite relative .md/.qmd links to #sec-...
+# Pass 2: Only rewrite links whose target file has a registered #sec- label
+link_re = re.compile(r'\]\((?!https?://)([^)#?]+\.(?:md|qmd))(#[^)]+)?\)')
+
+for filepath in files:
+    text = filepath.read_text(encoding="utf-8")
+
     def replace_link(m):
         rel_target, sub_anchor = m.group(1), m.group(2)
         if sub_anchor:
