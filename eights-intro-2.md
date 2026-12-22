@@ -1,6 +1,5 @@
 ---
 title: "What is Winning?"
-unnumbered: true
 format:
   html:
     include-in-header:
@@ -10,6 +9,7 @@ format:
           display: none;
         }
         </style>
+unnumbered: true
 ---
 
 [... What is winning?](eights-intro.md) 
