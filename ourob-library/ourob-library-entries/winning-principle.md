@@ -1,4 +1,8 @@
-# Winning Response
+---
+pagetitle: "Winning Response"
+---
+
+## Winning Response {.unnumbered .unlisted}
 
 Speculatively, we believe the involuntary-brain (i-brain) has a Winning Response, which triggers good feelings and normalization when exposed to what it assesses as "winning". (Keep in mind this would be entirely the i-brain and with no association with the conscious-brain (c-brain). Conscious thoughts or judgements are not involved. This would be handled entirely by the i-brain's simple functions.)
 
