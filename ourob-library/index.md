@@ -1,5 +1,9 @@
-# Index
-## Section
+---
+pagetitle: "Index"
+---
+
+## Index {.unnumbered .unlisted}
+### Section
 
 - [A](a.md)
 - [B](b.md)
