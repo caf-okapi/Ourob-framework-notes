@@ -3,7 +3,7 @@ pagetitle: "Index"
 ---
 
 ## Index {.unnumbered}
-### Section 
+### Navigation {.unnumbered .unlisted} 
 
 - [A](a.md)
 - [B](b.md)
