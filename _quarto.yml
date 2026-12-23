@@ -121,8 +121,8 @@ book:
     - part: "Appendices (Notes)"
       chapters:
       - appendices/notes/no-magical-thinking.md
-    - ourob-fantasy/index.md
-    - ourob-fantasy/the-analogy-ch1.md
+    - part: ourob-fantasy/index.md
+      - ourob-fantasy/the-analogy-ch1.md
     - appendices/________'_-wish.md
 
 number-sections: false
