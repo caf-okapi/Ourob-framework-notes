@@ -122,6 +122,7 @@ book:
       chapters:
       - appendices/notes/no-magical-thinking.md
     - part: ourob-fantasy/index.md
+      chapters:
       - ourob-fantasy/the-analogy-ch1.md
     - appendices/________'_-wish.md
 
