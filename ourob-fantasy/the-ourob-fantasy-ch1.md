@@ -2,7 +2,7 @@
 
 ... In the birth of a new Fantasy.
 
-## *A New Fantasy*
+## *A New Fantasy* {.unlisted}
 
 *You find yourself on the edge of an island. Before you lies a lush, verdant green forest. And in the distance, a twin-peaked mountain, the taller peak reaching up into a layer of clouds, catches your attention.*
 
@@ -20,7 +20,7 @@
 
 *As things stand now, though, there is nothing more to see with the trees in your way—so you resolve to find your way through this forest, and to explore whatever lies on the insides of this mysterious place.*
 
-## *Another's E--*
+## *Another's E--* {.unlisted}
 
 *You make your way through the forest for some moderate amount of time, pushing foliage and tree branches to the side. That's easy enough, but you certainly notice that something feels a little off here.*
 
@@ -70,7 +70,7 @@
 
 *With that resolve in mind, you continue on.*
 
-## *Nesting*
+## *Nesting* {.unlisted}
 
 *You find yourself on the mountain. It didn't take you all that long to get here despite the many different biomes you had to pass through on your way to its base. And even the climb from the base to where you are now had not been all that difficult.*
 
