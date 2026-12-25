@@ -81,7 +81,9 @@
 ~~#
 ~~#
 
-*As you sneak through the crevice in the rock, you break through to the other side into a wide open space. A really wide open space. You imagine that the expanse would feel similar to standing
+*As you sneak through the crevice in the rock, you break through to the other side into a wide open space. A really wide open space. You imagine that the expanse would feel similar to standing in a wife open stadium, or even more. At least if there were nothing here — but there is.*
+
+*All over the place, gnarled, twisted, and dry trees
 
 
 
