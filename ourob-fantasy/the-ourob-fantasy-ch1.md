@@ -93,3 +93,4 @@
 
 *You realize, as you're walking through, that you didn't have the best viewpoint where you were standing before, because now that you're atanding closer you notice that there are, in fact, huge eggs — quite similar to the one you'd seen before — in these nests.*
 
+*Though, not quite exactly the same, you notice. The one you'd seen from before — that one had been much more colorful. These were more plain and of a more regular eggshell color, as opposed to the dark dreen of the other, and more devoid of patterns or designs, in comparison. Not completely, though — there are several eggs here with swirls of gold or other colors, or speckles or blotches likewise, or of other designs.*
