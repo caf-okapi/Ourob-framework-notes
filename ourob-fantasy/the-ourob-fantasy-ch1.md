@@ -87,5 +87,9 @@
 
 *Their cracked, dry brown is not a very dissimilar color from the now more brownish rock, compared to the gray from earlier (even just earlier, passing through the crevice).* 
 
+*And in their branches are massive, huge nests. The biggest you've eveer seen. And they are everywhere.*
 
+*This same scene stretches as far as you can see from here, so you begin to move through to see if you can get to somewhere.*
+
+*You realize, as you're walking through, that you didn't have the best viewpoint where you were standing before, because now that you're atanding closer you notice that there are, in fact, huge eggs — quite similar to the one you'd seen before — in these nests.*
 
