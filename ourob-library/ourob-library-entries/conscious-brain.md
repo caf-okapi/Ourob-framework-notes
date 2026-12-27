@@ -1,5 +1,5 @@
 ---
-pagetitle: "Conscious Brain"
+pagetitle: "Conscious Brain (C-Brain)"
 ---
 
-## Conscious Brain {.unnumbered .unlisted}
+## Conscious Brain (C-Brain) {.unnumbered .unlisted}
