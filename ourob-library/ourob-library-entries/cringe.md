@@ -1,5 +1,5 @@
 ---
-pagetitle: "Cringe"
+pagetitle: "Cringe Response"
 ---
 
-## Cringe {.unnumbered .unlisted}
+## Cringe Response {.unnumbered .unlisted}
