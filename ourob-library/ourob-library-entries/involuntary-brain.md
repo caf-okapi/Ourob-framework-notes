@@ -1,5 +1,5 @@
 ---
-pagetitle: "Involuntary Brain"
+pagetitle: "Involuntary Brain (I-Brain)"
 ---
 
-## Involuntary Brain {.unnumbered .unlisted}
+## Involuntary Brain (I-Brain) {.unnumbered .unlisted}
