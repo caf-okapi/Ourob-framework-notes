@@ -94,3 +94,7 @@
 *You realize, as you're walking through, that you didn't have the best viewpoint where you were standing before, because now that you're atanding closer you notice that there are, in fact, huge eggs — quite similar to the one you'd seen before — in these nests.*
 
 *Though, not quite exactly the same, you notice. The one you'd seen from before — that one had been much more colorful. These were more plain and of a more regular eggshell color, as opposed to the dark dreen of the other, and more devoid of patterns or designs, in comparison. Not completely, though — there are several eggs here with swirls of gold or other colors, or speckles or blotches likewise, or of other designs.*
+
+*The nests themselves are about the size of a small car, maybe (at least in diameter), and there are several nests per tree. And each nest holds about 3-6 eggs, or so.*
+
+*Apart from these observations, you don't notice anything too remarkable. You look up to see that the higher mountain peak is still hidden beyond the clouds and out of sight. Turning your attention back to the trees, you continue forward.*
