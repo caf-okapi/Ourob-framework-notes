@@ -1,2 +1,5 @@
-# > Laziness {.unnumbered .unlisted}
+---
+pagetitle: "Laziness"
+---
+## > Laziness {.unnumbered .unlisted}
 
