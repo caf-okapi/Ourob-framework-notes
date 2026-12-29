@@ -1,2 +1,2 @@
-## > Laziness {.unnumbered .unlisted}
+# > Laziness {.unnumbered .unlisted}
 
